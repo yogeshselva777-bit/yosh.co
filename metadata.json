@@ -1,0 +1,8 @@
+
+{
+  "name": "yosh.co - Modern Gen-Z Fashion",
+  "description": "A premium e-commerce platform for yosh.co featuring sporty and bold fashion for the Gen-Z generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
